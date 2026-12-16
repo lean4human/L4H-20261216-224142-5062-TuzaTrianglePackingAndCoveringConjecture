@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224142-5062-TuzaTrianglePackingAndCoveringConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2fe9df64c78f2adc87aed9f7ebbd88329dadb50908b0f79ca664cfb1bbe02193",
+      "source": {
+        "revision": "6f9139384ea804031ea36df7e86cc512761bf64d",
+        "path": "README.md",
+        "sha256": "77d728002a3b6192c5ce56c534056ad2a2b8c53fc8863e69986ec53b9068131d",
+        "authors": [
+          "Zsolt Tuza"
+        ],
+        "locator": "Erdős (1988), section 10, printed p. 90 (PDF page 10), opening paragraph, the question attributed to Tuza. Tuza (1990), abstract, the conjecture sentence.",
+        "prior_credit": "Zsolt Tuza posed the conjecture. Paul Erdős recorded the edge-deletion formulation and noted sharpness for the complete graphs on four and five vertices. Jeff Kahn and Jinyoung Park proved that the inequality holds with high probability for binomial random graphs."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every such graph $G$ admit an edge set $D\\subseteq E$ whose deletion leaves a triangle-free graph and that satisfies the following bound?\n\n$$|D|\\le 2\\nu(G).$$\n\nDeleting $D$ leaves a triangle-free graph exactly when every triangle of $G$ contains an edge of $D$.",
+          "title": "Tuza’s Conjecture on Triangle Packing and Covering",
+          "value": "The conjecture compares two extremal quantities in every finite simple graph. The formal statement allows triangles in a packing to share vertices and requires the covering edges to belong to the graph."
+        },
+        "zh": {
+          "statement": "对每个这样的图 $G$，是否都存在边集 $D\\subseteq E$，使得删去 $D$ 后所得的图不含三角形，并且\n\n$$|D|\\le 2\\nu(G)$$\n\n成立？删去 $D$ 后不含三角形，当且仅当 $G$ 的每个三角形都含有 $D$ 中的一条边。",
+          "title": "Tuza 关于三角形打包与边覆盖的猜想",
+          "value": "该猜想比较每个有限简单图中的两个极值量。形式化允许打包中的三角形共用顶点，并要求用图自身的边覆盖每个三角形。"
+        }
+      }
+    }
+  }
 }
